@@ -1,0 +1,58 @@
+rt_name,rt_family,external_prior_score,external_evidence_type,external_rationale
+A.platensis-Cas1-RT,CRISPR-associated,0.12,crispr_associated_low_prior,CRISPR-associated RTs are distant from the canonical MMLV PE scaffold in this curated prior.
+CRISPRRT2-RT,CRISPR-associated,0.12,crispr_associated_low_prior,CRISPR-associated RTs are distant from the canonical MMLV PE scaffold in this curated prior.
+FuRT-Cas1-RT,CRISPR-associated,0.12,crispr_associated_low_prior,CRISPR-associated RTs are distant from the canonical MMLV PE scaffold in this curated prior.
+Med-CasRT,CRISPR-associated,0.12,crispr_associated_low_prior,CRISPR-associated RTs are distant from the canonical MMLV PE scaffold in this curated prior.
+ROSE-CRISPR-RT,CRISPR-associated,0.12,crispr_associated_low_prior,CRISPR-associated RTs are distant from the canonical MMLV PE scaffold in this curated prior.
+Er-RT,Group_II_Intron,0.52,groupII_functional_prior,Group-II intron RT; functional RT prior but not MMLV-like.
+GroupII_CLA-RT,Group_II_Intron,0.18,groupII_low_prior,Group-II intron RT class is functional but not canonical PE scaffold.
+Gs-RT,Group_II_Intron,0.36,groupII_low_moderate_prior,Group-II intron RT; distant from PE scaffold.
+LtrA-RT,Group_II_Intron,0.18,groupII_low_prior,Group-II intron RT class is functional but not canonical PE scaffold.
+Tel4c-RT,Group_II_Intron,0.18,groupII_low_prior,Group-II intron RT class is functional but not canonical PE scaffold.
+Bel-RT,LTR_Retrotransposon,0.12,ltr_distant_or_uncertain_low_prior,Distant/noncanonical LTR/retroelement RT; down-weighted in v2 audit relative to Tf1/Ty3.
+CHLRE,LTR_Retrotransposon,0.18,ltr_low_prior,LTR retrotransposon RT without specific PE-like evidence in this curated prior.
+FoxC-RT,LTR_Retrotransposon,0.18,ltr_low_prior,LTR retrotransposon RT without specific PE-like evidence in this curated prior.
+Gate-RT,LTR_Retrotransposon,0.12,ltr_distant_or_uncertain_low_prior,Distant/noncanonical LTR/retroelement RT; down-weighted in v2 audit relative to Tf1/Ty3.
+Gypsy-RT,LTR_Retrotransposon,0.18,ltr_low_prior,LTR retrotransposon RT without specific PE-like evidence in this curated prior.
+Line1-RT,LTR_Retrotransposon,0.18,ltr_low_prior,LTR retrotransposon RT without specific PE-like evidence in this curated prior.
+Ngaro-RT,LTR_Retrotransposon,0.12,ltr_distant_or_uncertain_low_prior,Distant/noncanonical LTR/retroelement RT; down-weighted in v2 audit relative to Tf1/Ty3.
+Tf1-RT,LTR_Retrotransposon,0.72,functional_ltr_retrotransposon_prior,"Tf1 is a well-studied LTR retrotransposon RT; functional RT prior, but less PE-like than MMLV."
+Ty1B-RT,LTR_Retrotransposon,0.18,ltr_low_prior,LTR retrotransposon RT without specific PE-like evidence in this curated prior.
+Ty3-RT,LTR_Retrotransposon,0.6,functional_ltr_retrotransposon_prior,Ty3 is a canonical LTR retrotransposon RT; moderate functional prior.
+Tyrosinerecomb-RT,LTR_Retrotransposon,0.12,ltr_distant_or_uncertain_low_prior,Distant/noncanonical LTR/retroelement RT; down-weighted in v2 audit relative to Tf1/Ty3.
+Abi-RT,Other,0.1,other_low_prior,Other RT class without specific PE-like evidence in this curated prior.
+CaMV-RT,Other,0.1,other_low_prior,Other RT class without specific PE-like evidence in this curated prior.
+DRG2-RT,Other,0.1,other_low_prior,Other RT class without specific PE-like evidence in this curated prior.
+Drg-RT,Other,0.1,other_low_prior,Other RT class without specific PE-like evidence in this curated prior.
+TCDM_11122-RT,Other,0.1,other_low_prior,Other RT class without specific PE-like evidence in this curated prior.
+Ec48-RT,Retron,0.3,retron_low_moderate_prior,"Retron RT; weak-to-moderate functional prior, distant from PE scaffold."
+Ec67-RT,Retron,0.12,retron_low_prior,Retron RT without specific PE-like evidence in this curated prior.
+Mx65-RT,Retron,0.12,retron_low_prior,Retron RT without specific PE-like evidence in this curated prior.
+Ne144-RT,Retron,0.3,retron_low_moderate_prior,"Retron RT; weak-to-moderate functional prior, distant from PE scaffold."
+Retron86-RT,Retron,0.12,retron_low_prior,Retron RT without specific PE-like evidence in this curated prior.
+Rs-RT,Retron,0.3,retron_low_moderate_prior,"Retron RT; weak-to-moderate functional prior, distant from PE scaffold."
+SEN1-RT,Retron,0.12,retron_low_prior,Retron RT without specific PE-like evidence in this curated prior.
+Sau1-RT,Retron,0.12,retron_low_prior,Retron RT without specific PE-like evidence in this curated prior.
+Thr-RT,Retron,0.12,retron_low_prior,Retron RT without specific PE-like evidence in this curated prior.
+Vc95-RT,Retron,0.3,retron_low_moderate_prior,"Retron RT; weak-to-moderate functional prior, distant from PE scaffold."
+Vp96-RT,Retron,0.55,retron_moderate_seed_prior,Retron RT candidate retained as a moderate seed despite distance from canonical PE scaffold.
+"retronE,coli-RT",Retron,0.12,retron_low_prior,Retron RT without specific PE-like evidence in this curated prior.
+ASLV-RT,Retroviral,0.78,retroviral_mmlv_like_prior,Retroviral RT with plausible MMLV-like PE-scaffold similarity; high but below canonical MMLV.
+AVIRE-RT,Retroviral,0.78,retroviral_mmlv_like_prior,Retroviral RT with plausible MMLV-like PE-scaffold similarity; high but below canonical MMLV.
+BAEMV-RT,Retroviral,0.78,retroviral_mmlv_like_prior,Retroviral RT with plausible MMLV-like PE-scaffold similarity; high but below canonical MMLV.
+BLV-RT,Retroviral,0.12,retroviral_noncanonical_low_prior,Retroviral-related RT but no strong MMLV-like PE-scaffold evidence in this curated prior; down-weighted in v2 audit.
+FENV1-RT,Retroviral,0.12,retroviral_noncanonical_low_prior,Retroviral-related RT but no strong MMLV-like PE-scaffold evidence in this curated prior; down-weighted in v2 audit.
+GALV-RT,Retroviral,0.78,retroviral_mmlv_like_prior,Retroviral RT with plausible MMLV-like PE-scaffold similarity; high but below canonical MMLV.
+HIVpol+MMLVRNaseH_RT,Retroviral,0.12,retroviral_noncanonical_low_prior,Retroviral-related RT but no strong MMLV-like PE-scaffold evidence in this curated prior; down-weighted in v2 audit.
+IPMA-RT,Retroviral,0.12,retroviral_noncanonical_low_prior,Retroviral-related RT but no strong MMLV-like PE-scaffold evidence in this curated prior; down-weighted in v2 audit.
+KORV-RT,Retroviral,0.78,retroviral_mmlv_like_prior,Retroviral RT with plausible MMLV-like PE-scaffold similarity; high but below canonical MMLV.
+MMLV-RT,Retroviral,1.0,canonical_PE_scaffold,M-MLV RT is the canonical reverse-transcriptase scaffold used in prime editors.
+MMTV-RT,Retroviral,0.78,retroviral_mmlv_like_prior,Retroviral RT with plausible MMLV-like PE-scaffold similarity; high but below canonical MMLV.
+MPMV-RT,Retroviral,0.78,retroviral_mmlv_like_prior,Retroviral RT with plausible MMLV-like PE-scaffold similarity; high but below canonical MMLV.
+PERV-RT,Retroviral,0.78,retroviral_mmlv_like_prior,Retroviral RT with plausible MMLV-like PE-scaffold similarity; high but below canonical MMLV.
+POL11ERV-RT,Retroviral,0.78,retroviral_mmlv_like_prior,Retroviral RT with plausible MMLV-like PE-scaffold similarity; high but below canonical MMLV.
+RSVSB-RT,Retroviral,0.12,retroviral_noncanonical_low_prior,Retroviral-related RT but no strong MMLV-like PE-scaffold evidence in this curated prior; down-weighted in v2 audit.
+SRV2-RT,Retroviral,0.78,retroviral_mmlv_like_prior,Retroviral RT with plausible MMLV-like PE-scaffold similarity; high but below canonical MMLV.
+WDSV-RT,Retroviral,0.12,retroviral_noncanonical_low_prior,Retroviral-related RT but no strong MMLV-like PE-scaffold evidence in this curated prior; down-weighted in v2 audit.
+WMSV-RT,Retroviral,0.78,retroviral_mmlv_like_prior,Retroviral RT with plausible MMLV-like PE-scaffold similarity; high but below canonical MMLV.
+AFY36037.1-RT,Unclassified,0.08,unclassified_low_prior,Unclassified RT without specific PE-like evidence in this curated prior.

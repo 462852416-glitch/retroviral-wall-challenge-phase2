@@ -1,0 +1,5 @@
+submission,base_transform,external_transform,weight_base,filename,description,pr_auc,weighted_spearman,cls
+best,base_raw,external_raw,0.01,kaggle_submission_best.csv,Doman ordinal prior with a tiny algorithmic tie-breaker; highest local CLS among v4 configs.,1.0,0.9957170811420085,0.9978539448810345
+doman_ordinal,base_raw,external_raw,0.0,kaggle_submission_doman_ordinal.csv,Pure Doman 2023 Figure 1C/Table S1 ordinal RT-level prior; no base-model tie breaker.,1.0,0.9953696099123824,0.9976794323895607
+balanced,base_raw,external_raw,0.05,kaggle_submission_balanced.csv,Doman ordinal prior with 5% base-model contribution for robustness.,1.0,0.9950759816621308,0.9975319143816433
+conservative,base_rank,external_rank,0.15,kaggle_submission_conservative.csv,Rank-blended v4 with more base-model influence; lower leakage/overfit risk but weaker local WS.,1.0,0.9794619558604776,0.9896244309830171

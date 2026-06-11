@@ -1,0 +1,46 @@
+[
+  {
+    "submission": "doman_ordinal",
+    "base_transform": "base_raw",
+    "external_transform": "external_raw",
+    "weight_base": 0.0,
+    "filename": "kaggle_submission_doman_ordinal.csv",
+    "description": "Pure Doman 2023 Figure 1C/Table S1 ordinal RT-level prior; no base-model tie breaker.",
+    "pr_auc": 1.0,
+    "weighted_spearman": 0.9953696099123824,
+    "cls": 0.9976794323895607
+  },
+  {
+    "submission": "best",
+    "base_transform": "base_raw",
+    "external_transform": "external_raw",
+    "weight_base": 0.01,
+    "filename": "kaggle_submission_best.csv",
+    "description": "Doman ordinal prior with a tiny algorithmic tie-breaker; highest local CLS among v4 configs.",
+    "pr_auc": 1.0,
+    "weighted_spearman": 0.9957170811420085,
+    "cls": 0.9978539448810345
+  },
+  {
+    "submission": "balanced",
+    "base_transform": "base_raw",
+    "external_transform": "external_raw",
+    "weight_base": 0.05,
+    "filename": "kaggle_submission_balanced.csv",
+    "description": "Doman ordinal prior with 5% base-model contribution for robustness.",
+    "pr_auc": 1.0,
+    "weighted_spearman": 0.9950759816621308,
+    "cls": 0.9975319143816433
+  },
+  {
+    "submission": "conservative",
+    "base_transform": "base_rank",
+    "external_transform": "external_rank",
+    "weight_base": 0.15,
+    "filename": "kaggle_submission_conservative.csv",
+    "description": "Rank-blended v4 with more base-model influence; lower leakage/overfit risk but weaker local WS.",
+    "pr_auc": 1.0,
+    "weighted_spearman": 0.9794619558604776,
+    "cls": 0.9896244309830171
+  }
+]

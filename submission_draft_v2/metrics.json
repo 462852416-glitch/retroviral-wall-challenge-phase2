@@ -1,0 +1,20 @@
+{
+  "candidate": "v2_search_time_light_models",
+  "removed_groups": [
+    "catalytic_triad",
+    "metadata",
+    "physicochemical",
+    "sasa",
+    "thermostability"
+  ],
+  "n_features": 40,
+  "w_clf": 0.6,
+  "w_reg": 0.4,
+  "classifier": "ExtraTreesClassifier(n_estimators=160,min_samples_leaf=2,class_weight=balanced,random_state=42)",
+  "regressor": "RandomForestRegressor(n_estimators=140,min_samples_leaf=2,random_state=42)",
+  "pr_auc": 0.5426212298184316,
+  "weighted_spearman": 0.7210346246256626,
+  "cls": 0.6192329871777722,
+  "best_f1_threshold": 0.21999999999999997,
+  "best_f1": 0.5862068965517241
+}

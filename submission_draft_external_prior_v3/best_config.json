@@ -1,0 +1,9 @@
+{
+  "candidate": "base_raw_external_raw_w0.01",
+  "weight_base": 0.01,
+  "base_transform": "base_raw",
+  "external_transform": "external_raw",
+  "pr_auc": 1.0,
+  "weighted_spearman": 0.8691874117469194,
+  "cls": 0.9300163336051869
+}

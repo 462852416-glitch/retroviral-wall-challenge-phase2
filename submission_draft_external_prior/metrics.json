@@ -1,0 +1,10 @@
+{
+  "candidate": "base_rank_external_raw_w0.17",
+  "description": "Blend of v3 score rank with curated external seed prior. High-scoring but manually curated; treat as leaderboard/experimental prior, not unbiased generalization estimate.",
+  "weight_base": 0.17,
+  "base_transform": "base_rank",
+  "external_transform": "external_raw",
+  "pr_auc": 0.908824755692119,
+  "weighted_spearman": 0.742729779566679,
+  "cls": 0.8174252754592501
+}

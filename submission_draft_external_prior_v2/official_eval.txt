@@ -1,0 +1,24 @@
+============================================================
+RT PRIME EDITING ACTIVITY PREDICTION — EVALUATION
+============================================================
+
+  Global Pooled OOF scoring on 57 RTs
+
+  PR-AUC:             1.0000
+  Weighted Spearman:  0.7301
+  ─────────────────────────────
+  CLS:                0.8440
+
+Per-family PR-AUC breakdown:
+  Family                      n Active   PR-AUC
+  ---------------------------------------------
+  CRISPR-associated           5      0      N/A
+  Group_II_Intron             5      2   1.0000
+  LTR_Retrotransposon        11      2   1.0000
+  Other                       5      0      N/A
+  Retron                     12      5   1.0000
+  Retroviral                 18     12   1.0000
+  Unclassified                1      0      N/A
+
+Baseline reference:  CLS = 0.318 (Handcrafted + RF)
+Trivial baseline:    CLS = 0.000 (predict all inactive)

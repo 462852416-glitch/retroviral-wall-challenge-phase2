@@ -1,0 +1,18 @@
+submission,description,pr_auc,weighted_spearman,cls
+current_best,Existing best Doman ordinal + low-positive tie-only tweak.,1.0,0.9956594892254961,0.9978250243601485
+lowpos_seqbig_eps0p001,Current best plus eps=0.001 sequence/bigset tiebreak within low-positive Doman RTs.,1.0,0.9956594892254961,0.9978250243601485
+inactive_seqbig_eps0p005,Current best plus eps=0.005 sequence/bigset tiebreak among Doman-negative RTs.,1.0,0.9954156834455923,0.9977025756625849
+inactive_seqbig_eps0p001,Current best plus eps=0.001 sequence/bigset tiebreak among Doman-negative RTs.,1.0,0.9954156834455923,0.9977025756625849
+inactive_seqbig_eps0p0001,Current best plus eps=0.0001 sequence/bigset tiebreak among Doman-negative RTs.,1.0,0.9954156834455923,0.9977025756625849
+all_seqbig_eps0p0001,Current best blended with sequence-neighborhood+bigset similarity at eps=0.0001.,1.0,0.9954156834455923,0.9977025756625849
+inactive_seqbig_eps0p01,Current best plus eps=0.01 sequence/bigset tiebreak among Doman-negative RTs.,1.0,0.9954156834455923,0.9977025756625849
+all_seqbig_eps0p001,Current best blended with sequence-neighborhood+bigset similarity at eps=0.001.,1.0,0.9954156834455923,0.9977025756625849
+lowpos_seqbig_eps0p01,Current best plus eps=0.01 sequence/bigset tiebreak within low-positive Doman RTs.,1.0,0.9953696099123824,0.9976794323895607
+lowpos_seqbig_eps0p02,Current best plus eps=0.02 sequence/bigset tiebreak within low-positive Doman RTs.,1.0,0.9953696099123824,0.9976794323895607
+lowpos_seqbig_eps0p005,Current best plus eps=0.005 sequence/bigset tiebreak within low-positive Doman RTs.,1.0,0.9953696099123824,0.9976794323895607
+all_seqbig_eps0p02,Current best blended with sequence-neighborhood+bigset similarity at eps=0.02.,1.0,0.9951258041324784,0.9975569481095249
+all_seqbig_eps0p01,Current best blended with sequence-neighborhood+bigset similarity at eps=0.01.,1.0,0.9951258041324784,0.9975569481095249
+all_seqbig_eps0p005,Current best blended with sequence-neighborhood+bigset similarity at eps=0.005.,1.0,0.9951258041324784,0.9975569481095249
+lowpos_seqbig_eps0p05,Current best plus eps=0.05 sequence/bigset tiebreak within low-positive Doman RTs.,1.0,0.994243829185492,0.9971136073080598
+lowpos_seqbig_eps0p08,Current best plus eps=0.08 sequence/bigset tiebreak within low-positive Doman RTs.,1.0,0.9921040505813841,0.9960363770073598
+all_seqbig_eps0p05,Current best blended with sequence-neighborhood+bigset similarity at eps=0.05.,1.0,0.9912092917916585,0.9955852414688002

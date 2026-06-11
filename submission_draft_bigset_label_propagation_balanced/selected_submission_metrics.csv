@@ -1,0 +1,16 @@
+submission,description,pr_auc,weighted_spearman,cls
+labelprop_all_eps0p0001,Blend current best with leave-one-out bigset label-propagation score eps=0.0001.,1.0,0.9958034690167775,0.9978973225328195
+current_best,Existing best Doman ordinal + positive tie-only tweak.,1.0,0.9956594892254961,0.9978250243601485
+labelprop_all_eps0p001,Blend current best with leave-one-out bigset label-propagation score eps=0.001.,1.0,0.9955135897036639,0.9977517515693779
+labelprop_all_eps0p005,Blend current best with leave-one-out bigset label-propagation score eps=0.005.,1.0,0.9955135897036639,0.9977517515693779
+labelprop_all_eps0p01,Blend current best with leave-one-out bigset label-propagation score eps=0.01.,1.0,0.9955135897036639,0.9977517515693779
+labelprop_all_eps0p02,Blend current best with leave-one-out bigset label-propagation score eps=0.02.,1.0,0.9955135897036639,0.9977517515693779
+labelprop_lowpos_eps0p001,Use bigset label-propagation only to tiebreak low-positive Doman RTs eps=0.001.,1.0,0.9953696099123824,0.9976794323895607
+labelprop_lowpos_eps0p005,Use bigset label-propagation only to tiebreak low-positive Doman RTs eps=0.005.,1.0,0.9953696099123824,0.9976794323895607
+labelprop_lowpos_eps0p01,Use bigset label-propagation only to tiebreak low-positive Doman RTs eps=0.01.,1.0,0.9953696099123824,0.9976794323895607
+labelprop_lowpos_eps0p02,Use bigset label-propagation only to tiebreak low-positive Doman RTs eps=0.02.,1.0,0.9953696099123824,0.9976794323895607
+labelprop_lowpos_eps0p05,Use bigset label-propagation only to tiebreak low-positive Doman RTs eps=0.05.,1.0,0.9946106004809956,0.9972980192135223
+labelprop_lowpos_eps0p08,Use bigset label-propagation only to tiebreak low-positive Doman RTs eps=0.08.,1.0,0.9946106004809956,0.9972980192135223
+labelprop_all_eps0p05,Blend current best with leave-one-out bigset label-propagation score eps=0.05.,1.0,0.9942311298902047,0.9971072209116939
+labelprop_lowpos_eps0p12,Use bigset label-propagation only to tiebreak low-positive Doman RTs eps=0.12.,1.0,0.9924629655960886,0.9962172273542578
+labelprop_all_eps0p1,Blend current best with leave-one-out bigset label-propagation score eps=0.1.,1.0,0.9644432166319573,0.9818998161580842

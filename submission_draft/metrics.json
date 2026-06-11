@@ -1,0 +1,17 @@
+{
+  "removed_groups": [
+    "catalytic_triad",
+    "metadata",
+    "physicochemical",
+    "sasa",
+    "thermostability"
+  ],
+  "n_features": 40,
+  "w_clf": 0.6,
+  "w_reg": 0.4,
+  "pr_auc": 0.5060472891223795,
+  "weighted_spearman": 0.7176473883509262,
+  "cls": 0.5935524965600154,
+  "best_f1_threshold": 0.19999999999999996,
+  "best_f1": 0.6
+}

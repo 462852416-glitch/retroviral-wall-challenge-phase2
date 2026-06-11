@@ -1,0 +1,22 @@
+rt_name,rt_family,pe_efficiency_pct,predicted_score,external_prior_score,external_evidence_type,true_efficiency_rank,predicted_rank,rank_error,abs_rank_error,curation_priority,external_search_focus
+Ty3-RT,LTR_Retrotransposon,9.0,0.5778528331273607,0.6,ltr_functional_prior_v3,10,14,4,4,medium,Moderate positive; v3 slightly over Er. Need exact PE efficiency evidence.
+Gs-RT,Group_II_Intron,1.0,0.2993609178481123,0.34,groupII_low_moderate_seed_v3,20,17,-3,3,medium,Low group-II positive; should stay below Er/Ty3/Vp96 but above inactive group-II.
+BAEMV-RT,Retroviral,16.5,0.7470197437802577,0.76,retroviral_mmlv_like_prior_v3,8,5,-3,3,medium,True PE% moderate; v3 high block maybe okay but needs evidence.
+Vc95-RT,Retron,1.5,0.234254342719211,0.28,retron_low_moderate_prior_v3,17,18,1,1,low,Retron low positive; verify whether prior should exceed Rs/Ec48.
+ASLV-RT,Retroviral,4.5,0.7418887828169904,0.76,retroviral_mmlv_like_prior_v3,14,13,-1,1,low,Low positive but v3 ranks high in retroviral block; need down-ranking evidence.
+KORV-RT,Retroviral,26.5,0.7471822974271993,0.76,retroviral_mmlv_like_prior_v3,3,4,1,1,low,High-efficiency retroviral RT; need RT-level PE efficiency evidence to rank vs WMSV/Tf1/MMLV.
+WMSV-RT,Retroviral,23.5,0.7472340425531915,0.76,retroviral_mmlv_like_prior_v3,4,3,-1,1,low,Predicted very high; need external evidence to justify ordering relative to KORV/AVIRE/PERV.
+Tf1-RT,LTR_Retrotransposon,34.0,0.8518644157325397,0.86,A_manual_Tf1_direct_PE_evidence,2,2,0,0,low,Find direct RT-level PE efficiency or variant evidence.
+MMLV-RT,Retroviral,41.0,0.9999114521970012,1.0,A_manual_mmlv_canonical_PE_scaffold,1,1,0,0,low,Find direct RT-level PE efficiency or variant evidence.
+MPMV-RT,Retroviral,7.0,0.7421229471923046,0.76,retroviral_mmlv_like_prior_v3,12,12,0,0,low,Low/moderate positive; need evidence to rank below stronger retroviral RTs.
+PERV-RT,Retroviral,21.0,0.746537983521002,0.76,retroviral_mmlv_like_prior_v3,6,6,0,0,low,True PE% high; need evidence to rank above lower retroviral positives.
+POL11ERV-RT,Retroviral,1.5,0.7456318247638944,0.76,retroviral_mmlv_like_prior_v3,17,9,-8,8,high,Low positive but v3 ranks high in retroviral block; major Weighted Spearman risk.
+Er-RT,Group_II_Intron,12.5,0.5110074261919696,0.54,groupII_functional_seed_v3,9,15,6,6,high,Should rank above Ty3/Vp96 by local PE%; seek group-II PE efficiency evidence.
+GALV-RT,Retroviral,5.5,0.7464852408751431,0.76,retroviral_mmlv_like_prior_v3,13,7,-6,6,high,True PE% lower than many retrovirals; avoid overranking solely because it is MMLV-like.
+Vp96-RT,Retron,8.0,0.4875351216257148,0.52,retron_moderate_seed_v3,11,16,5,5,high,Moderate retron seed; need RT-level evidence vs retron low positives.
+Ec48-RT,Retron,1.5,0.2317021276595744,0.28,retron_Ec48_WT_low_moderate_v3,17,21,4,4,high,WT Ec48 low positive; distinguish WT Ec48 from PE6a/evoEc48.
+Rs-RT,Retron,2.5,0.2319204890691705,0.28,retron_low_moderate_prior_v3,16,20,4,4,high,Retron low positive; v3 under-ranks relative to Vc95/Ne144; search exact retron RT evidence.
+SRV2-RT,Retroviral,3.5,0.7430366045625751,0.76,retroviral_mmlv_like_prior_v3,15,11,-4,4,high,Low positive but v3 ranks high in retroviral block; need down-ranking evidence.
+AVIRE-RT,Retroviral,23.0,0.745681927900026,0.76,retroviral_mmlv_like_prior_v3,5,8,3,3,high,True PE% high but v3 ranks it mid retroviral block; search avian retrovirus RT PE evidence.
+MMTV-RT,Retroviral,19.0,0.7435755583220292,0.76,retroviral_mmlv_like_prior_v3,7,10,3,3,high,True PE% moderate-high but v3 block ranking underplaces it; search MMTV RT PE/structure evidence.
+Ne144-RT,Retron,0.5,0.233537161106397,0.28,retron_low_moderate_prior_v3,21,19,-2,2,high,Lowest active retron; avoid overranking over Rs/Ec48 without evidence.

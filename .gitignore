@@ -1,0 +1,27 @@
+# Python/runtime
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+.DS_Store
+
+# Bulky/raw/generated data not needed in git code review
+.lobster_workspace/
+data/raw/
+data/external/
+outputs/
+
+# Archives generated during Kaggle iterations; directories with selected small CSVs/README remain allowed
+*.zip
+*.tar.gz
+*.tgz
+
+# Secrets/local config
+.env
+.env.*
+*.pem
+*.key
+*credentials*
+*secret*

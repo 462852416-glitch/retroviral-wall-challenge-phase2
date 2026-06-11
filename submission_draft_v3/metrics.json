@@ -1,0 +1,11 @@
+{
+  "candidate": "v3_esm2_pca4_plus_aacomp_blend",
+  "formula": "0.82*rank(0.64*rank(v2_score)+0.36*normalize(esm2_pca4_logreg_C0.02)) + 0.18*normalize(aacomp_logreg_C1)",
+  "pr_auc": 0.6342622243426124,
+  "weighted_spearman": 0.7533813491170696,
+  "cls": 0.6887090307749182,
+  "best_f1_threshold": 0.3967647538685995,
+  "best_f1": 0.5818181818181818,
+  "n": 57,
+  "n_active": 21
+}

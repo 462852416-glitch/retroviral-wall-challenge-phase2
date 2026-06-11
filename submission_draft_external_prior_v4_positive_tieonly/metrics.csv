@@ -1,0 +1,2 @@
+submission,pr_auc,weighted_spearman,cls,description
+v4_positive_tieonly,1.0,0.9956594892254961,0.9978250243601485,Pure v4 Doman ordinal; only 1.5% positive tie adjusted.

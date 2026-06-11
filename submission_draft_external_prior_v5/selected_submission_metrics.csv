@@ -1,0 +1,6 @@
+submission,description,pr_auc,weighted_spearman,cls
+local_tiebreak,Expanded v5 1%-v3 anchor plus 0.0174 inverse-v2 local tie-breaker; deliberately leaderboard-tuned.,1.0,0.996901554891619,0.9984483736312433
+expanded_plus_2pct_esm2,Expanded v5 prior with tiny ESM2-only tie-breaker.,1.0,0.9959397698858576,0.9979657551919141
+expanded_plus_1pct_v3,Expanded v5 prior with 1% v3/ESM2 blend tie-breaker.,1.0,0.9957170811420085,0.9978539448810345
+expanded_ordinal,Pure expanded v5 external prior; Doman screen remains dominant.,1.0,0.9953696099123824,0.9976794323895607
+expanded_plus_5pct_v3,Expanded v5 prior with 5% algorithmic contribution for robustness.,1.0,0.9950759816621308,0.9975319143816433

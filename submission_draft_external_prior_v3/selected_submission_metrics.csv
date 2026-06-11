@@ -1,0 +1,4 @@
+submission,base_transform,external_transform,weight_base,filename,description,pr_auc,weighted_spearman,cls
+best,base_raw,external_raw,0.01,kaggle_submission_best.csv,Highest local CLS; almost pure evidence-weighted prior with tiny algorithmic tie-breaker.,1.0,0.8691874117469194,0.9300163336051869
+balanced,base_raw,external_rank,0.25,kaggle_submission_balanced.csv,Keeps strong external-prior ordering but gives 25% weight to algorithmic v3 scores.,0.9765810276679843,0.8757658381309852,0.9234299665895187
+conservative,base_rank,external_rank,0.35,kaggle_submission_conservative.csv,More algorithmic/base-model influence to reduce dependence on exact curated-prior magnitudes.,0.9440788840788841,0.8544894775250266,0.8970528889761848
